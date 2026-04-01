@@ -1,0 +1,94 @@
+{
+  "HomePage": {
+    
+  "nav": {
+    "search": "Rechercher",
+    "forCommissioners": "Espace commissaire",
+    "login": "Connexion",
+    "register": "S'inscrire"
+  },
+  "hero": {
+    "title": "Trouvez un commissaire judiciaire près de vous",
+    "subtitle": "Recherchez parmi 1508 commissaires judiciaires agréés au Maroc — rapidement, gratuitement, en toute confiance.",
+    "searchPlaceholder": "Entrez votre ville ou code postal...",
+    "searchButton": "Rechercher",
+    "badge": "1508 commissaires référencés"
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "subtitle": "Trouvez le bon commissaire en moins de 2 minutes",
+    "steps": {
+      "search": {
+        "title": "Recherchez",
+        "description": "Entrez votre ville ou activez la géolocalisation pour voir les commissaires les plus proches."
+      },
+      "compare": {
+        "title": "Comparez",
+        "description": "Consultez les profils, les avis des clients et les horaires d'ouverture de chaque commissaire."
+      },
+      "contact": {
+        "title": "Contactez",
+        "description": "Appelez directement ou demandez un rendez-vous en quelques clics, sans intermédiaire."
+      }
+    }
+  },
+  "features": {
+    "title": "Pourquoi utiliser notre plateforme",
+    "subtitle": "Tout ce dont vous avez besoin pour trouver le bon professionnel",
+    "items": {
+      "map": {
+        "title": "Carte interactive",
+        "description": "Visualisez tous les commissaires sur une carte et trouvez le plus proche de chez vous."
+      },
+      "verified": {
+        "title": "Professionnels vérifiés",
+        "description": "Tous les commissaires sont agréés et référencés officiellement au Maroc."
+      },
+      "hours": {
+        "title": "Horaires en temps réel",
+        "description": "Sachez si le commissaire est disponible avant de vous déplacer."
+      },
+      "reviews": {
+        "title": "Avis clients",
+        "description": "Consultez les expériences d'autres clients pour faire le meilleur choix."
+      },
+      "appointment": {
+        "title": "Prise de rendez-vous",
+        "description": "Demandez un rendez-vous directement depuis l'application, sans appel téléphonique."
+      },
+      "documents": {
+        "title": "Documents requis",
+        "description": "Consultez la liste des documents à préparer avant votre déplacement."
+      }
+    }
+  },
+  "cta": {
+    "title": "Vous êtes commissaire judiciaire ?",
+    "subtitle": "Inscrivez votre cabinet gratuitement et soyez visible auprès de milliers de citoyens au Maroc.",
+    "button": "Inscrire mon cabinet — gratuitement",
+    "note": "Inscription gratuite · Aucune carte bancaire requise"
+  },
+  "stats": {
+    "commissioners": "Commissaires référencés",
+    "cities": "Villes couvertes",
+    "users": "Utilisateurs par mois"
+  }
+},
+ "Footer": {
+    "tagline": "La référence des commissaires judiciaires au Maroc.",
+    "links": {
+      "title": "Liens utiles",
+      "search": "Rechercher un commissaire",
+      "forCommissioners": "Espace commissaire",
+      "about": "À propos",
+      "contact": "Contact"
+    },
+    "legal": {
+      "title": "Informations légales",
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation",
+      "cookies": "Cookies"
+    },
+    "copyright": "© {year} MoubassirPro. Tous droits réservés."
+  }
+}
